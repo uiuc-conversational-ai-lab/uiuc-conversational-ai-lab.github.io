@@ -1,8 +1,10 @@
-- name: Nguyen Hoang
+- name: Nguyen Khoi Hoang
   photo: nguyen.jpg
   has_hobbies: 0
   webpage: https://nguyenkhoihoang.github.io/
   email: nkhoang2@illinois.edu
+  has_research_interests: 1
+  research_interests: User Simulation Evaluation, Health AI
   number_educ: 1
   education1: BS VinUniversity
 
