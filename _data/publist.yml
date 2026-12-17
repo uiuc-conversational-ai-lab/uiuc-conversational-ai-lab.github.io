@@ -1,3 +1,10 @@
+- title: "Asymmetrically Unfair Decision Making and Reasoning in LLMs"
+  authors: Pardis Sadat Zahraei, Faeze Brahman, Dilek Hakkani-Tür, Gokhan Tur, Maarten Sap
+  link:
+    url: https://openreview.net/forum?id=gMwMuCy6uy
+    display: International Conference on Learning Representations (ICLR). 2027.
+  highlight: 1
+
 - title: "When Successful Strategies Fail: Adaptation to Environmental Novelty in Terminal Agents"
   authors: Janvijay Singh, Vaishnavi Shrivastava, Dilek Hakkani-Tur, Ece Kamar, Asli Celikyilmaz
   link:
