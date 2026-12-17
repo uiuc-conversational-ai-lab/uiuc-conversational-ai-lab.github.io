@@ -1,9 +1,46 @@
+- title: "EditableWorlds: Editing Infinite Diffusion Worlds Without Retraining"
+  authors: Vardhan Dongre, Chirag Jitendra Chandnani, Songwen Chen, Ryan A. Rossi, John Reid, Dilek Hakkani-Tür
+  link:
+    url: https://arxiv.org/abs/2612.05581
+    display: Preprint. 2026.
+  highlight: 1
+
+- title: "KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization"
+  authors: Tarik Can Ozden, Sachidanand VS, Ram Prakash Reddy Motati, Ozgur Kara, Dilek Hakkani-Tür, Junho Kim, James Matthew Rehg
+  link:
+    url: https://arxiv.org/abs/2611.33715
+    display: Preprint. 2026.
+  highlight: 1
+
+- title: "VeriEvolve: Evaluator-First Evolution for Tool-Using Agents"
+  authors: Yueshen Li, Kamer Ali Yuksel, Gokhan Tur, Dilek Hakkani-Tür, João Pedro Maia
+  link:
+    url: https://arxiv.org/abs/2610.29005
+    display: Preprint. 2026.
+  highlight: 1
+
+
+- title: "Learning User Representations to Improve Simulation Fidelity"
+  authors: Shuhaib Mehri, Philippe Laban, Michel Galley, Dilek Hakkani-Tür, Jennifer Neville, Jianfeng Gao
+  link:
+    url: https://arxiv.org/abs/2610.22518
+    display: Preprint. 2026.
+  highlight: 1
+
+- title: "PersEvalBench: Can LLM Evaluators Judge Contextually Appropriate Use of Persona Information?"
+  authors: Xinyi Liu, Hooshang Nayyeri, Emine Yilmaz, Dilek Hakkani-Tur, Charith Peris, Hari Thadakamalla
+  link:
+    url: https://arxiv.org/abs/2610.19314
+    display: Preprint. 2026.
+  highlight: 1
+
 - title: "Popular Knowledge Propagates More Errors in LLM Knowledge Updating"
   authors: Yuji Zhang, Weibing Wang, Cheng Qian, Duo Zhou, Dilek Hakkani-Tür, Kathleen McKeown, Chengxiang Zhai, Heng Ji
   link:
     url: https://arxiv.org/abs/2609.08067
     display: Preprint. 2026.
   highlight: 1
+
 
 - title: "Hear2Act: Benchmarking When Prosody Should Change What an Assistant Does"
   authors: Xinyi Liu, Hooshang Nayyeri, Dilek Hakkani-Tur, Emine Yilmaz, Joo-Kyung Kim, Yifei Zhang, Charith Peris, Hari Thadakamalla
@@ -66,13 +103,6 @@
   authors: Priyanka Kargupta, Shuhaib Mehri, Dilek Hakkani-Tur, Jiawei Han
   link:
     url: https://arxiv.org/abs/2603.12226
-    display: Preprint. 2026.
-  highlight: 1
-
-- title: "ATOD: An Evaluation Framework and Benchmark for Agentic Task-Oriented Dialogue System"
-  authors: Yifei Zhang, Hooshang Nayyeri, Rinat Khaziev, Emine Yilmaz, Gokhan Tur, Dilek Hakkani-Tür, Hari Thadakamalla
-  link:
-    url: https://arxiv.org/abs/2601.11854
     display: Preprint. 2026.
   highlight: 1
 
